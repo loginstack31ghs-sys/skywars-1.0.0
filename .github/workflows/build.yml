@@ -1,0 +1,26 @@
+name: Build SkyWars
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: JDK 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: maven
+      - name: Derle
+        run: mvn -B clean package
+      - name: Jar'ı yükle
+        uses: actions/upload-artifact@v4
+        with:
+          name: SkyWars-jar
+          path: target/SkyWars-*.jar
