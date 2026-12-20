@@ -1,0 +1,14 @@
+name: SkyWars
+version: 1.0.0
+main: me.skywars.SkyWarsPlugin
+api-version: '1.21'
+description: Komple SkyWars sistemi (arena, kit, loot, NPC, istatistik)
+commands:
+  skywars:
+    aliases: [sw]
+    description: SkyWars ana komutu
+    usage: /sw help
+permissions:
+  skywars.admin:
+    description: Yönetici komutları
+    default: op

@@ -1,0 +1,45 @@
+# Kit ayarları. Madde formatı: MADDE miktar [ench=isim:seviye] [slot=head|chest|legs|feet|offhand] [name=Isim]
+# permission boş bırakılırsa herkes kullanabilir.
+kits:
+  varsayilan:
+    name: "&fVarsayılan"
+    icon: STONE_SWORD
+    description: ["&7Standart başlangıç.", "&7Ekstra eşya yok."]
+    permission: ""
+    items: []
+  okcu:
+    name: "&aOkçu"
+    icon: BOW
+    description: ["&7Yay ve oklarla başla."]
+    permission: ""
+    items:
+      - "BOW 1 ench=power:1"
+      - "ARROW 20"
+      - "WOODEN_SWORD 1"
+  tank:
+    name: "&9Tank"
+    icon: IRON_CHESTPLATE
+    description: ["&7Demir zırhla başla."]
+    permission: ""
+    items:
+      - "IRON_CHESTPLATE 1 slot=chest"
+      - "IRON_BOOTS 1 slot=feet"
+      - "WOODEN_SWORD 1"
+  insaatci:
+    name: "&6İnşaatçı"
+    icon: OAK_PLANKS
+    description: ["&7Bol blok ve su kovası."]
+    permission: ""
+    items:
+      - "OAK_PLANKS 48"
+      - "WATER_BUCKET 1"
+      - "STONE_PICKAXE 1"
+  savasci:
+    name: "&cSavaşçı"
+    icon: IRON_SWORD
+    description: ["&7Taş kılıç ve deri zırh."]
+    permission: ""
+    items:
+      - "STONE_SWORD 1 ench=sharpness:1"
+      - "LEATHER_HELMET 1 slot=head"
+      - "LEATHER_BOOTS 1 slot=feet"

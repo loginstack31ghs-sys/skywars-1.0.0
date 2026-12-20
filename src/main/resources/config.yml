@@ -1,0 +1,23 @@
+# SkyWars ana ayar dosyası
+prefix: "&8[&e&lSkyWars&8] &r"
+
+scoreboard:
+  title: "&e&lSKYWARS"
+  footer: "&eplay.sunucun.com"
+
+npc:
+  name: "&e&lSKYWARS"
+  subtitle: "&aTıkla ve Oyna!"
+
+game:
+  countdown: 20            # Oyun başlama geri sayımı (saniye)
+  full-countdown: 10       # Arena dolunca geri sayım buna düşer
+  grace-seconds: 10        # Oyun başında PvP korumasi
+  time-limit: 840          # Maksimum oyun süresi (saniye)
+  end-seconds: 10          # Oyun bitince lobiye dönüş süresi
+  refill-times: [180, 360] # Sandık yenileme zamanları (oyun saniyesi)
+  border-shrink-start: 480
+  border-shrink-duration: 180
+  border-final-size: 24
+  tnt-auto-ignite: true    # Konan TNT otomatik patlar
+  allowed-commands: [sw, skywars, msg, tell, r, w, hub, lobby, leave]
